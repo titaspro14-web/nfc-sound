@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body style="margin:0;height:100vh;display:flex;align-items:center;justify-content:center;"
+      onclick="playSound()">
+
+<h1>Paspausk bet kur</h1>
+
+<audio id="sound" src="garsas.mp3"></audio>
+
+<script>
+function playSound() {
+  document.getElementById("sound").play();
+}
+</script>
+
+</body>
+</html>
